@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>L'algoritmo di Euclide · Elementi in movimento</title>
+  <meta name="description" content="Per trovare il massimo comune divisore di due numeri basta togliere ripetutamente il più piccolo dal più grande. È uno degli algoritmi più antichi ancora in uso.">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Elementi <span>in movimento</span></a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#euclide">Euclide</a>
+        <a href="../index.html#archimede">Archimede</a>
+        <a href="../timeline.html">Linea del tempo</a>
+        <a href="../fonti.html">Fonti</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenuto" class="wrap">
+    <p class="kicker">Euclide · Elementi, Libro VII</p>
+    <h1>L'algoritmo di Euclide</h1>
+    <p class="lead">Per trovare il massimo comune divisore di due numeri basta togliere ripetutamente il più piccolo dal più grande. È uno degli algoritmi più antichi ancora in uso.</p>
+    <p class="fonte">Fonte: Euclide, <em>Elementi</em>, Libro VII, Proposizioni 1 e 2</p>
+
+    <h2>Il contesto</h2>
+    <p>I libri VII, VIII e IX degli <em>Elementi</em> parlano di numeri interi. Per Euclide un numero è una lunghezza fatta di unità, e "misurare" un numero vuol dire stare in esso un numero esatto di volte.</p>
+    <p>Il massimo comune divisore (MCD) di due numeri è la misura più grande che sta esattamente in entrambi. Euclide lo trova con un procedimento che chiama "antifairesi", sottrazione alternata: si toglie il minore dal maggiore finché si può, poi si ripete con il resto.</p>
+
+    <p class="idea"><strong>L'idea in una frase.</strong> Un rettangolo di lati a e b si riempie di quadrati sempre più piccoli: il lato dell'ultimo quadrato è il massimo comune divisore.</p>
+
+    <h2>Prova tu</h2>
+    <div class="lab" id="lab">
+      <div class="controls">
+        <label>a <input type="number" id="a" min="1" max="500" value="42"></label>
+        <label>b <input type="number" id="b" min="1" max="500" value="30"></label>
+        <button type="button" id="calc">Prepara</button>
+      </div>
+      <svg id="fig" viewBox="0 0 640 420" role="img" aria-label="Rettangolo diviso in quadrati secondo l'algoritmo di Euclide"></svg>
+      <div class="readout" id="readout"></div>
+    </div>
+
+    <details class="approfondimento">
+      <summary>Approfondimento</summary>
+      <p>Ogni volta che si toglie il numero minore dal maggiore, il massimo comune divisore non cambia: un numero che misura sia a sia b misura anche a − b. Per questo, quando il resto diventa zero, l'ultimo numero rimasto è il MCD.</p>
+      <p>Oggi si scrive l'algoritmo con la divisione con resto, che raggruppa più sottrazioni in una sola:</p>
+      <p class="formula">MCD(a, b) = MCD(b, a mod b), &nbsp; MCD(a, 0) = a</p>
+      <p>Se l'ultimo quadrato ha lato 1, i due numeri si dicono "primi tra loro". Questo algoritmo è usato ancora oggi, per esempio nella crittografia che protegge le comunicazioni su internet.</p>
+    </details>
+
+    <nav class="pager" aria-label="Moduli">
+      <a href="../euclide/pitagora.html">← Teorema di Pitagora</a>
+      <a href="../euclide/primi.html">Infinità dei numeri primi →</a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">Elementi in movimento · codice MIT, testi CC BY-SA 4.0 · <a href="../fonti.html">Fonti e crediti</a></div>
+  </footer>
+  <script type="module" src="../js/moduli/mcd.js"></script>
+</body>
+</html>

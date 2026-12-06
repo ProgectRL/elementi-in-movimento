@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La legge della leva · Elementi in movimento</title>
+  <meta name="description" content=""Datemi un punto d'appoggio e solleverò il mondo." Due pesi sono in equilibrio quando le loro distanze dal fulcro sono inversamente proporzionali ai pesi.">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Elementi <span>in movimento</span></a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#euclide">Euclide</a>
+        <a href="../index.html#archimede">Archimede</a>
+        <a href="../timeline.html">Linea del tempo</a>
+        <a href="../fonti.html">Fonti</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenuto" class="wrap">
+    <p class="kicker">Archimede · Sull'equilibrio dei piani</p>
+    <h1>La legge della leva</h1>
+    <p class="lead">"Datemi un punto d'appoggio e solleverò il mondo." Due pesi sono in equilibrio quando le loro distanze dal fulcro sono inversamente proporzionali ai pesi.</p>
+    <p class="fonte">Fonte: Archimede, <em>Sull'equilibrio dei piani</em>, Libro I, Proposizioni 6 e 7</p>
+
+    <h2>Il contesto</h2>
+    <p>Archimede nacque a Siracusa, in Sicilia, intorno al 287 a.C. Fu matematico, fisico e ingegnere. Nell'opera <em>Sull'equilibrio dei piani</em> tratta la meccanica come Euclide trattava la geometria: parte da pochi postulati (per esempio: pesi uguali a distanze uguali stanno in equilibrio) e ne ricava delle proposizioni.</p>
+    <p>La frase sul punto d'appoggio gli viene attribuita da Pappo di Alessandria, alcuni secoli dopo. Plutarco racconta che Archimede mosse da solo, con un sistema di carrucole, una nave tirata in secco.</p>
+
+    <p class="idea"><strong>L'idea in una frase.</strong> La leva è in equilibrio quando peso × distanza dal fulcro è uguale dai due lati: un peso piccolo, lontano, bilancia un peso grande, vicino.</p>
+
+    <h2>Prova tu</h2>
+    <div class="lab" id="lab">
+      <svg id="fig" viewBox="0 0 640 340" role="img" aria-label="Leva con un fulcro e due pesi"></svg>
+      <div class="controls">
+        <label>Peso sinistro <input type="range" id="m1" min="1" max="10" value="6"> <output id="m1o"></output></label>
+        <label>Distanza sinistra <input type="range" id="d1" min="1" max="10" value="2"> <output id="d1o"></output></label>
+        <label>Peso destro <input type="range" id="m2" min="1" max="10" value="2"> <output id="m2o"></output></label>
+        <label>Distanza destra <input type="range" id="d2" min="1" max="10" value="6"> <output id="d2o"></output></label>
+      </div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+
+    <details class="approfondimento">
+      <summary>Approfondimento</summary>
+      <p>Archimede dimostra la legge prima per pesi commensurabili (che hanno una misura comune) e poi per quelli incommensurabili. In linguaggio moderno:</p>
+      <p class="formula">m₁ · d₁ = m₂ · d₂</p>
+      <p>Il prodotto peso × distanza si chiama oggi <strong>momento</strong>. La stessa legge spiega le forbici, lo schiaccianoci, la carriola, l'altalena a bilico e il nostro avambraccio.</p>
+      <p>Nella simulazione l'asta si inclina dalla parte del momento più grande; l'angolo è solo indicativo.</p>
+    </details>
+
+    <nav class="pager" aria-label="Moduli">
+      <a href="../euclide/primi.html">← Infinità dei numeri primi</a>
+      <a href="../archimede/galleggiamento.html">Principio di Archimede →</a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">Elementi in movimento · codice MIT, testi CC BY-SA 4.0 · <a href="../fonti.html">Fonti e crediti</a></div>
+  </footer>
+  <script type="module" src="../js/moduli/leva.js"></script>
+</body>
+</html>

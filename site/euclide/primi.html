@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>I numeri primi sono infiniti · Elementi in movimento</title>
+  <meta name="description" content="Data una qualunque lista di numeri primi, Euclide mostra come trovarne uno che non c'è. Quindi nessuna lista può contenerli tutti.">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Elementi <span>in movimento</span></a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#euclide">Euclide</a>
+        <a href="../index.html#archimede">Archimede</a>
+        <a href="../timeline.html">Linea del tempo</a>
+        <a href="../fonti.html">Fonti</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenuto" class="wrap">
+    <p class="kicker">Euclide · Elementi, Libro IX</p>
+    <h1>I numeri primi sono infiniti</h1>
+    <p class="lead">Data una qualunque lista di numeri primi, Euclide mostra come trovarne uno che non c'è. Quindi nessuna lista può contenerli tutti.</p>
+    <p class="fonte">Fonte: Euclide, <em>Elementi</em>, Libro IX, Proposizione 20</p>
+
+    <h2>Il contesto</h2>
+    <p>Un numero primo è un numero maggiore di 1 che si può dividere esattamente solo per 1 e per sé stesso: 2, 3, 5, 7, 11, 13… Ogni altro numero si ottiene moltiplicando dei primi, che sono quindi i "mattoni" dell'aritmetica.</p>
+    <p>Euclide non dice "i primi sono infiniti": dice che i numeri primi sono <em>più di qualsiasi quantità proposta</em>. È una delle dimostrazioni più eleganti di tutta la matematica, e si basa su un'idea semplicissima.</p>
+
+    <p class="idea"><strong>L'idea in una frase.</strong> Moltiplica tutti i primi della lista e aggiungi 1: il numero che ottieni lascia resto 1 diviso per ciascuno di loro, quindi i suoi fattori primi sono nuovi.</p>
+
+    <h2>Prova tu</h2>
+    <div class="lab" id="lab">
+      <p class="fonte">Scegli i numeri primi della tua lista di partenza, poi segui i passi.</p>
+      <div class="chip-row" id="chips" role="group" aria-label="Primi della lista"></div>
+      <div id="board" class="board"></div>
+    </div>
+
+    <details class="approfondimento">
+      <summary>Approfondimento</summary>
+      <p>Attenzione a un errore frequente: il numero P + 1 <strong>non</strong> è sempre primo. Con la lista 2, 3, 5, 7, 11, 13 si ottiene 30 031 = 59 × 509. Ma questo non rovina la dimostrazione: 59 e 509 sono primi che non stavano nella lista, ed è proprio quello che serviva.</p>
+      <p>Se la lista contenesse tutti i primi, P + 1 dovrebbe essere diviso da uno di loro; invece li lascia tutti con resto 1. Quindi la lista era incompleta, qualunque essa fosse.</p>
+    </details>
+
+    <nav class="pager" aria-label="Moduli">
+      <a href="../euclide/mcd.html">← Algoritmo di Euclide</a>
+      <a href="../archimede/leva.html">Legge della leva →</a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">Elementi in movimento · codice MIT, testi CC BY-SA 4.0 · <a href="../fonti.html">Fonti e crediti</a></div>
+  </footer>
+  <script type="module" src="../js/moduli/primi.js"></script>
+</body>
+</html>

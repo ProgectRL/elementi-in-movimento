@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Il principio di Archimede · Elementi in movimento</title>
+  <meta name="description" content="Un corpo immerso in un liquido riceve una spinta verso l'alto pari al peso del liquido che sposta. Per questo alcune cose galleggiano e altre affondano.">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Elementi <span>in movimento</span></a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#euclide">Euclide</a>
+        <a href="../index.html#archimede">Archimede</a>
+        <a href="../timeline.html">Linea del tempo</a>
+        <a href="../fonti.html">Fonti</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenuto" class="wrap">
+    <p class="kicker">Archimede · Sui galleggianti</p>
+    <h1>Il principio di Archimede</h1>
+    <p class="lead">Un corpo immerso in un liquido riceve una spinta verso l'alto pari al peso del liquido che sposta. Per questo alcune cose galleggiano e altre affondano.</p>
+    <p class="fonte">Fonte: Archimede, <em>Sui galleggianti</em>, Libro I, Proposizioni 5-7</p>
+
+    <h2>Il contesto</h2>
+    <p>Secondo Vitruvio, il re Gerone II di Siracusa sospettava che l'orafo avesse mescolato argento all'oro della sua corona. Archimede capì come scoprirlo mentre entrava nella vasca da bagno e vedeva salire l'acqua; uscì gridando "Eureka!", "Ho trovato!". Il racconto è probabilmente una leggenda.</p>
+    <p>Quello che è certo è il trattato <em>Sui galleggianti</em>, il primo testo di idrostatica della storia, in cui Archimede enuncia il principio e lo usa anche per studiare la stabilità delle navi.</p>
+
+    <p class="idea"><strong>L'idea in una frase.</strong> Se il corpo pesa meno dell'acqua che può spostare galleggia, immerso quel tanto che basta a spostare il proprio peso; se pesa di più, affonda.</p>
+
+    <h2>Prova tu</h2>
+    <div class="lab" id="lab">
+      <svg id="fig" viewBox="0 0 640 420" role="img" aria-label="Vasca con un liquido e un corpo immerso"></svg>
+      <div class="controls">
+        <label>Densità del corpo <input type="range" id="rb" min="0.1" max="3" step="0.05" value="0.6"> <output id="rbo"></output></label>
+        <label>Liquido
+          <select id="liq">
+            <option value="1.0">Acqua dolce (1,00 g/cm³)</option>
+            <option value="1.03">Acqua di mare (1,03 g/cm³)</option>
+            <option value="0.92">Olio d'oliva (0,92 g/cm³)</option>
+            <option value="13.6">Mercurio (13,6 g/cm³)</option>
+          </select>
+        </label>
+        <button type="button" id="drop" class="primary">Immergi</button>
+      </div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+
+    <details class="approfondimento">
+      <summary>Approfondimento</summary>
+      <p>La spinta S verso l'alto è il peso del liquido spostato:</p>
+      <p class="formula">S = ρ<sub>liquido</sub> · V<sub>immerso</sub> · g</p>
+      <p>Un corpo che galleggia è in equilibrio quando la spinta uguaglia il suo peso, quindi la frazione immersa è il rapporto fra le densità: un cubo di ghiaccio (0,92 g/cm³) in acqua sta immerso per il 92%. Un pezzo di ferro (7,9 g/cm³) affonda in acqua ma galleggia sul mercurio.</p>
+      <p>Per la corona: oro e argento hanno densità diverse (19,3 e 10,5 g/cm³). A parità di peso, una corona con argento ha un volume maggiore e quindi sposta più acqua di un blocco d'oro puro.</p>
+    </details>
+
+    <nav class="pager" aria-label="Moduli">
+      <a href="../archimede/leva.html">← Legge della leva</a>
+      <a href="../archimede/pi-greco.html">Misura del cerchio →</a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">Elementi in movimento · codice MIT, testi CC BY-SA 4.0 · <a href="../fonti.html">Fonti e crediti</a></div>
+  </footer>
+  <script type="module" src="../js/moduli/galleggiamento.js"></script>
+</body>
+</html>

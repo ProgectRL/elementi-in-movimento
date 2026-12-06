@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>I postulati e il triangolo equilatero · Elementi in movimento</title>
+  <meta name="description" content="Con una riga e un compasso, e cinque regole di partenza, Euclide costruisce tutta la geometria.">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Elementi <span>in movimento</span></a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#euclide">Euclide</a>
+        <a href="../index.html#archimede">Archimede</a>
+        <a href="../timeline.html">Linea del tempo</a>
+        <a href="../fonti.html">Fonti</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenuto" class="wrap">
+    <p class="kicker">Euclide · Elementi, Libro I</p>
+    <h1>I postulati e il triangolo equilatero</h1>
+    <p class="lead">Con una riga e un compasso, e cinque regole di partenza, Euclide costruisce tutta la geometria.</p>
+    <p class="fonte">Fonte: Euclide, <em>Elementi</em>, Libro I, postulati 1-5 e Proposizione 1</p>
+
+    <h2>Il contesto</h2>
+    <p>Euclide insegnò ad Alessandria d'Egitto intorno al 300 a.C. I suoi <em>Elementi</em>, in tredici libri, raccolgono la matematica greca del tempo in un ordine nuovo: si parte da poche definizioni e da cinque <strong>postulati</strong>, cioè affermazioni che si accettano senza dimostrazione, e da lì si dimostra tutto il resto, una proposizione dopo l'altra.</p>
+    <p>I cinque postulati chiedono di poter:</p>
+    <ol>
+      <li>tracciare una retta da un punto a un altro punto;</li>
+      <li>prolungare un segmento quanto si vuole;</li>
+      <li>tracciare un cerchio con qualsiasi centro e qualsiasi raggio;</li>
+      <li>considerare uguali tutti gli angoli retti;</li>
+      <li>se una retta che taglia altre due forma dallo stesso lato angoli interni la cui somma è minore di due angoli retti, quelle due rette, prolungate, si incontrano da quel lato (il famoso postulato delle parallele).</li>
+    </ol>
+    <p>La prima proposizione del Libro I usa subito i postulati 1 e 3: costruire un triangolo equilatero su un segmento dato.</p>
+
+    <p class="idea"><strong>L'idea in una frase.</strong> Due cerchi con lo stesso raggio, centrati agli estremi di un segmento, si incontrano in un punto che dista uguale da entrambi gli estremi.</p>
+
+    <h2>Prova tu</h2>
+    <div class="lab" id="lab">
+      <svg id="fig" viewBox="0 0 640 400" role="img" aria-label="Costruzione del triangolo equilatero su un segmento AB con due cerchi"></svg>
+      <p class="fonte">Trascina i punti A e B per cambiare il segmento: la costruzione funziona sempre.</p>
+    </div>
+
+    <details class="approfondimento">
+      <summary>Approfondimento</summary>
+      <p>Perché il triangolo è equilatero? Il punto C sta sul cerchio di centro A, quindi CA = AB (sono raggi dello stesso cerchio). C sta anche sul cerchio di centro B, quindi CB = AB. Due cose uguali a una terza sono uguali tra loro (è la prima delle "nozioni comuni" di Euclide), quindi CA = CB = AB.</p>
+      <p>Euclide non dimostra che i due cerchi si incontrano davvero: lo dà per evidente dalla figura. Questa piccola lacuna fu notata molti secoli dopo, e nel 1899 David Hilbert riscrisse gli assiomi della geometria per colmarla.</p>
+      <p>Il quinto postulato, molto più complicato degli altri, fece discutere i matematici per oltre duemila anni. Nell'Ottocento si scoprì che si può sostituirlo con altre regole ottenendo geometrie diverse e coerenti: le geometrie non euclidee.</p>
+    </details>
+
+    <nav class="pager" aria-label="Moduli">
+      <span></span>
+      <a href="../euclide/pitagora.html">Teorema di Pitagora →</a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">Elementi in movimento · codice MIT, testi CC BY-SA 4.0 · <a href="../fonti.html">Fonti e crediti</a></div>
+  </footer>
+  <script type="module" src="../js/moduli/postulati.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pi greco con i poligoni · Elementi in movimento</title>
+  <meta name="description" content="Archimede chiude il cerchio tra due poligoni, uno dentro e uno fuori, e raddoppia i lati fino a 96. Così dimostra che π sta fra 3 + 10/71 e 3 + 1/7.">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Elementi <span>in movimento</span></a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#euclide">Euclide</a>
+        <a href="../index.html#archimede">Archimede</a>
+        <a href="../timeline.html">Linea del tempo</a>
+        <a href="../fonti.html">Fonti</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenuto" class="wrap">
+    <p class="kicker">Archimede · Misura del cerchio</p>
+    <h1>Pi greco con i poligoni</h1>
+    <p class="lead">Archimede chiude il cerchio tra due poligoni, uno dentro e uno fuori, e raddoppia i lati fino a 96. Così dimostra che π sta fra 3 + 10/71 e 3 + 1/7.</p>
+    <p class="fonte">Fonte: Archimede, <em>Misura del cerchio</em>, Proposizione 3</p>
+
+    <h2>Il contesto</h2>
+    <p>Che il rapporto tra circonferenza e diametro fosse sempre lo stesso era noto da tempo, ma nessuno sapeva calcolarlo con certezza. Archimede ebbe l'idea di non calcolarlo direttamente, ma di <strong>stringerlo</strong> tra due valori: il perimetro di un poligono inscritto (più corto della circonferenza) e quello di un poligono circoscritto (più lungo).</p>
+    <p>Partendo dall'esagono e raddoppiando quattro volte i lati (12, 24, 48, 96), ottenne il primo calcolo rigoroso di π della storia, senza calcolatrici e senza la nostra scrittura dei numeri.</p>
+
+    <p class="idea"><strong>L'idea in una frase.</strong> Più lati hanno i poligoni, più si avvicinano al cerchio, e il valore di π resta intrappolato tra i loro perimetri.</p>
+
+    <h2>Prova tu</h2>
+    <div class="lab" id="lab">
+      <svg id="fig" viewBox="0 0 640 440" role="img" aria-label="Cerchio con un poligono inscritto e uno circoscritto"></svg>
+      <div class="controls">
+        <label>Numero di lati <input type="range" id="n" min="3" max="96" value="6"> <output id="no"></output></label>
+        <button type="button" id="dbl" class="primary">Raddoppia i lati</button>
+        <button type="button" id="hex">Torna all'esagono</button>
+      </div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+
+    <details class="approfondimento">
+      <summary>Approfondimento</summary>
+      <p>Con il diametro uguale a 1, il perimetro del poligono inscritto con n lati è n · sin(180°/n) e quello del circoscritto è n · tan(180°/n). Archimede non aveva il seno e la tangente: ad ogni raddoppio ricavava i nuovi lati da quelli vecchi con un teorema sulle bisettrici, e approssimava le radici quadrate con frazioni scelte con cura (per esempio 265/153 &lt; √3 &lt; 1351/780).</p>
+      <p class="formula">3 + 10/71 &lt; π &lt; 3 + 1/7</p>
+      <p>In decimali: 3,1408 &lt; π &lt; 3,1429. Il valore 22/7 = 3 + 1/7 è rimasto per secoli l'approssimazione più usata.</p>
+    </details>
+
+    <nav class="pager" aria-label="Moduli">
+      <a href="../archimede/galleggiamento.html">← Principio di Archimede</a>
+      <a href="../archimede/parabola.html">Quadratura della parabola →</a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">Elementi in movimento · codice MIT, testi CC BY-SA 4.0 · <a href="../fonti.html">Fonti e crediti</a></div>
+  </footer>
+  <script type="module" src="../js/moduli/pigreco.js"></script>
+</body>
+</html>

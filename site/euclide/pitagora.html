@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Il teorema di Pitagora · Elementi in movimento</title>
+  <meta name="description" content="Nel triangolo rettangolo il quadrato sull'ipotenusa è uguale alla somma dei quadrati sui cateti. Euclide lo dimostra tagliando il quadrato grande in due rettangoli.">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Elementi <span>in movimento</span></a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#euclide">Euclide</a>
+        <a href="../index.html#archimede">Archimede</a>
+        <a href="../timeline.html">Linea del tempo</a>
+        <a href="../fonti.html">Fonti</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenuto" class="wrap">
+    <p class="kicker">Euclide · Elementi, Libro I</p>
+    <h1>Il teorema di Pitagora</h1>
+    <p class="lead">Nel triangolo rettangolo il quadrato sull'ipotenusa è uguale alla somma dei quadrati sui cateti. Euclide lo dimostra tagliando il quadrato grande in due rettangoli.</p>
+    <p class="fonte">Fonte: Euclide, <em>Elementi</em>, Libro I, Proposizione 47</p>
+
+    <h2>Il contesto</h2>
+    <p>Il teorema porta il nome di Pitagora, vissuto circa due secoli prima di Euclide, ma la relazione era già nota ai Babilonesi oltre mille anni prima. La dimostrazione degli <em>Elementi</em> è però di Euclide, ed è famosa per la sua figura, che gli studenti del Medioevo chiamavano "mulino a vento" o "sedia della sposa".</p>
+    <p>Per Euclide il teorema non parla di numeri ma di <strong>figure</strong>: il quadrato costruito sull'ipotenusa ha la stessa area dei due quadrati costruiti sui cateti, messi insieme.</p>
+
+    <p class="idea"><strong>L'idea in una frase.</strong> L'altezza abbassata sull'ipotenusa divide il quadrato grande in due rettangoli: ognuno ha la stessa area del quadrato sul cateto vicino.</p>
+
+    <h2>Prova tu</h2>
+    <div class="lab" id="lab">
+      <svg id="fig" viewBox="0 0 640 560" role="img" aria-label="Triangolo rettangolo con i quadrati costruiti sui tre lati"></svg>
+      <p class="fonte">Trascina il vertice C lungo il semicerchio: l'angolo in C resta retto e le aree si aggiornano.</p>
+      <div class="readout" id="readout"></div>
+    </div>
+
+    <details class="approfondimento">
+      <summary>Approfondimento</summary>
+      <p>La dimostrazione di Euclide passa per i triangoli. Il triangolo che ha per base il cateto AC e vertice in uno degli spigoli del quadrato sull'ipotenusa è uguale (si sovrappone esattamente) a un triangolo con base AB e vertice in un angolo del quadrato su AC. Il primo è metà del quadrato su AC, il secondo è metà del rettangolo vicino ad A. Quindi quadrato e rettangolo hanno la stessa area. Lo stesso ragionamento vale dall'altra parte.</p>
+      <p class="formula">a² + b² = c²</p>
+      <p>Subito dopo, nella Proposizione 48, Euclide dimostra anche il contrario: se il quadrato su un lato è uguale alla somma dei quadrati sugli altri due, l'angolo opposto è retto.</p>
+    </details>
+
+    <nav class="pager" aria-label="Moduli">
+      <a href="../euclide/postulati.html">← Postulati e costruzioni</a>
+      <a href="../euclide/mcd.html">Algoritmo di Euclide →</a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">Elementi in movimento · codice MIT, testi CC BY-SA 4.0 · <a href="../fonti.html">Fonti e crediti</a></div>
+  </footer>
+  <script type="module" src="../js/moduli/pitagora.js"></script>
+</body>
+</html>

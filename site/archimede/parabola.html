@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La quadratura della parabola · Elementi in movimento</title>
+  <meta name="description" content="Archimede riempie un segmento di parabola con triangoli sempre più piccoli e scopre che la sua area è esattamente 4/3 del triangolo più grande.">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Elementi <span>in movimento</span></a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#euclide">Euclide</a>
+        <a href="../index.html#archimede">Archimede</a>
+        <a href="../timeline.html">Linea del tempo</a>
+        <a href="../fonti.html">Fonti</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenuto" class="wrap">
+    <p class="kicker">Archimede · Quadratura della parabola</p>
+    <h1>La quadratura della parabola</h1>
+    <p class="lead">Archimede riempie un segmento di parabola con triangoli sempre più piccoli e scopre che la sua area è esattamente 4/3 del triangolo più grande.</p>
+    <p class="fonte">Fonte: Archimede, <em>Quadratura della parabola</em>, Proposizioni 17-24</p>
+
+    <h2>Il contesto</h2>
+    <p>"Quadrare" una figura voleva dire trovare un poligono con la stessa area. Per le figure con lati curvi era un problema famoso e difficilissimo: la quadratura del cerchio, per esempio, si rivelò impossibile.</p>
+    <p>Archimede riuscì a quadrare il segmento di parabola, cioè la regione tra una parabola e una sua corda. Il suo metodo, oggi chiamato <strong>metodo di esaustione</strong>, anticipa di quasi duemila anni le idee del calcolo integrale.</p>
+
+    <p class="idea"><strong>L'idea in una frase.</strong> Ogni nuova fila di triangoli ha un quarto dell'area della fila precedente, e la somma 1 + 1/4 + 1/16 + … vale esattamente 4/3.</p>
+
+    <h2>Prova tu</h2>
+    <div class="lab" id="lab">
+      <svg id="fig" viewBox="0 0 640 400" role="img" aria-label="Segmento di parabola riempito da triangoli"></svg>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+
+    <details class="approfondimento">
+      <summary>Approfondimento</summary>
+      <p>Il primo triangolo ha per base la corda e il vertice nel punto della parabola dove la tangente è parallela alla corda. Sui due lati obliqui si costruiscono due triangoli dello stesso tipo, e così via. Archimede dimostra che i due triangoli nuovi, insieme, hanno 1/4 dell'area del triangolo da cui nascono.</p>
+      <p class="formula">1 + 1/4 + 1/16 + 1/64 + … = 4/3</p>
+      <p>Archimede non parla di somme infinite: dimostra per assurdo che l'area non può essere né maggiore né minore di 4/3 del triangolo. È lo stesso ragionamento rigoroso che oggi si usa per definire i limiti.</p>
+    </details>
+
+    <nav class="pager" aria-label="Moduli">
+      <a href="../archimede/pi-greco.html">← Misura del cerchio</a>
+      <span></span>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">Elementi in movimento · codice MIT, testi CC BY-SA 4.0 · <a href="../fonti.html">Fonti e crediti</a></div>
+  </footer>
+  <script type="module" src="../js/moduli/parabola.js"></script>
+</body>
+</html>
