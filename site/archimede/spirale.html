@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La spirale di Archimede · Elementi in movimento</title>
+  <meta name="description" content="Un punto si allontana dal centro a velocità costante, mentre la semiretta su cui si trova gira a velocità costante. Il punto disegna una spirale con spire tutte alla stessa distanza.">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../img/icone/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../img/icone/apple-touch-icon.png">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <meta name="theme-color" content="#b5562b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Elementi">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Elementi <span>in movimento</span></a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#euclide">Euclide</a>
+        <a href="../index.html#archimede">Archimede</a>
+        <a href="../timeline.html">Linea del tempo</a>
+        <a href="../fonti.html">Fonti</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenuto" class="wrap">
+    <p class="kicker">Archimede · Sulle spirali</p>
+    <h1>La spirale di Archimede</h1>
+    <p class="lead">Un punto si allontana dal centro a velocità costante, mentre la semiretta su cui si trova gira a velocità costante. Il punto disegna una spirale con spire tutte alla stessa distanza.</p>
+    <p class="fonte">Fonte: Archimede, <em>Sulle spirali</em>, definizioni e Proposizioni 12, 18 e 24</p>
+
+    <h2>Il contesto</h2>
+    <p>Archimede dedicò un intero trattato a questa curva, che descrive così: una semiretta ruota in un piano con velocità costante attorno alla sua origine, e intanto un punto si muove lungo di essa, partendo dall'origine, anch'esso con velocità costante.</p>
+    <p>La spirale gli serviva per risolvere due problemi famosi: dividere un angolo in parti uguali e trovare un segmento lungo quanto una circonferenza. Oggi la stessa forma si ritrova nei rotoli di carta, nei solchi dei dischi in vinile e nelle molle degli orologi.</p>
+
+    <p class="idea"><strong>L'idea in una frase.</strong> Ogni giro completo il punto si allontana dal centro sempre della stessa quantità, e l'area racchiusa dal primo giro è un terzo del cerchio che lo contiene.</p>
+
+    <h2>Prova tu</h2>
+    <div class="lab" id="lab">
+      <svg id="fig" viewBox="0 0 640 440" role="img" aria-label="Spirale di Archimede disegnata da un punto su una semiretta che ruota"></svg>
+      <div class="controls">
+        <button type="button" id="play" class="primary">▶ Disegna</button>
+        <button type="button" id="reset">⟲ Ricomincia</button>
+        <label>Giri <input type="range" id="giri" min="1" max="4" value="3"> <output id="girio"></output></label>
+        <label><input type="checkbox" id="area"> Mostra l'area del primo giro</label>
+      </div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+
+    <details class="approfondimento">
+      <summary>Approfondimento</summary>
+      <p>In coordinate polari la spirale si scrive con una formula semplicissima: la distanza dal centro è proporzionale all'angolo percorso.</p>
+      <p class="formula">r = a · θ</p>
+      <p>Dopo un giro (θ = 2π) il punto è a distanza 2πa, dopo due giri a 4πa, e così via: le spire sono equidistanti. Nella Proposizione 24 Archimede dimostra che l'area racchiusa dal primo giro è un terzo del cerchio di raggio 2πa, con lo stesso metodo di esaustione della parabola.</p>
+      <p>Nella Proposizione 18 mostra anche che la tangente alla spirale, dopo il primo giro, permette di costruire un segmento lungo quanto la circonferenza: un modo, "con una curva in più", di rettificare il cerchio.</p>
+    </details>
+
+    <nav class="pager" aria-label="Moduli">
+      <a href="../archimede/parabola.html">← Quadratura della parabola</a>
+      <a href="../archimede/sfera-cilindro.html">La sfera e il cilindro →</a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">Elementi in movimento · codice MIT, testi CC BY-SA 4.0 · <a href="../fonti.html">Fonti e crediti</a></div>
+  </footer>
+  <script type="module" src="../js/moduli/spirale.js"></script>
+  <script type="module" src="../js/pwa.js"></script>
+</body>
+</html>

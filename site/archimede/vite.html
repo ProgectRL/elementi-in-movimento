@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La vite di Archimede · Elementi in movimento</title>
+  <meta name="description" content="Un'elica chiusa in un tubo inclinato: girando la manovella, l'acqua sale dal basso verso l'alto senza pompe e senza valvole.">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../img/icone/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../img/icone/apple-touch-icon.png">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <meta name="theme-color" content="#b5562b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Elementi">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Elementi <span>in movimento</span></a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#euclide">Euclide</a>
+        <a href="../index.html#archimede">Archimede</a>
+        <a href="../timeline.html">Linea del tempo</a>
+        <a href="../fonti.html">Fonti</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenuto" class="wrap">
+    <p class="kicker">Archimede · ingegneria</p>
+    <h1>La vite di Archimede</h1>
+    <p class="lead">Un'elica chiusa in un tubo inclinato: girando la manovella, l'acqua sale dal basso verso l'alto senza pompe e senza valvole.</p>
+    <p class="fonte">Fonte: Diodoro Siculo, <em>Biblioteca storica</em>, Libri I e V; Vitruvio, <em>De architectura</em>, Libro X</p>
+
+    <h2>Il contesto</h2>
+    <p>Diodoro Siculo racconta che Archimede inventò questa macchina durante un viaggio in Egitto, dove i contadini la usavano per portare l'acqua del Nilo nei campi. Lo storico la descrive anche nelle miniere di Spagna, dove serviva a svuotare le gallerie dall'acqua. Alcuni studiosi pensano che macchine simili esistessero già prima, ma il nome di Archimede le è rimasto legato.</p>
+    <p>La vite di Archimede è ancora usata oggi: negli impianti di depurazione, per sollevare cereali e sabbia, e in alcune piccole centrali idroelettriche, dove funziona al contrario, girando grazie all'acqua che scende.</p>
+
+    <p class="idea"><strong>L'idea in una frase.</strong> Se il tubo è poco inclinato, ogni spira dell'elica forma una piccola conca che trattiene l'acqua; girando la vite, le conche avanzano verso l'alto e l'acqua con loro.</p>
+
+    <h2>Prova tu</h2>
+    <div class="lab" id="lab">
+      <svg id="fig" viewBox="0 0 640 400" role="img" aria-label="Vite di Archimede inclinata che solleva l'acqua da una vasca bassa a una vasca alta"></svg>
+      <div class="controls">
+        <button type="button" id="play" class="primary">▶ Gira la manovella</button>
+        <label>Velocità <input type="range" id="vel" min="1" max="5" value="2"> <output id="velo"></output></label>
+        <label>Inclinazione <input type="range" id="inc" min="20" max="60" step="5" value="30"> <output id="inco"></output></label>
+      </div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+
+    <details class="approfondimento">
+      <summary>Approfondimento</summary>
+      <p>Perché funziona? Guardando la vite di lato, ogni spira ha un punto più basso. L'acqua si raccoglie lì, come in una conca. Quando la vite gira, il punto più basso di ogni spira si sposta lungo l'asse, verso l'alto, di un passo a ogni giro: l'acqua lo segue senza mai dover "salire" davvero dentro la sua conca.</p>
+      <p>C'è però un limite: se il tubo è troppo inclinato, più ripido dell'elica stessa, le conche spariscono e l'acqua scivola indietro. Le viti reali lavorano di solito tra 20° e 40°. Nell'animazione, oltre una certa inclinazione la vite gira a vuoto.</p>
+    </details>
+
+    <nav class="pager" aria-label="Moduli">
+      <a href="../archimede/arenario.html">← L'Arenario</a>
+      <span></span>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">Elementi in movimento · codice MIT, testi CC BY-SA 4.0 · <a href="../fonti.html">Fonti e crediti</a></div>
+  </footer>
+  <script type="module" src="../js/moduli/vite.js"></script>
+  <script type="module" src="../js/pwa.js"></script>
+</body>
+</html>

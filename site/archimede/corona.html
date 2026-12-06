@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La corona di Gerone · Elementi in movimento</title>
+  <meta name="description" content="Una corona d'oro e un blocco d'oro puro pesano uguale. Se la corona contiene argento, ha un volume più grande e fa traboccare più acqua.">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../img/icone/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../img/icone/apple-touch-icon.png">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <meta name="theme-color" content="#b5562b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Elementi">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Elementi <span>in movimento</span></a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#euclide">Euclide</a>
+        <a href="../index.html#archimede">Archimede</a>
+        <a href="../timeline.html">Linea del tempo</a>
+        <a href="../fonti.html">Fonti</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenuto" class="wrap">
+    <p class="kicker">Archimede · il racconto di Vitruvio</p>
+    <h1>La corona di Gerone</h1>
+    <p class="lead">Una corona d'oro e un blocco d'oro puro pesano uguale. Se la corona contiene argento, ha un volume più grande e fa traboccare più acqua.</p>
+    <p class="fonte">Fonte: Vitruvio, <em>De architectura</em>, Libro IX, Prefazione 9-12; Archimede, <em>Sui galleggianti</em>, Libro I</p>
+
+    <h2>Il contesto</h2>
+    <p>Il re Gerone II di Siracusa aveva dato a un orafo una quantità precisa d'oro per fare una corona votiva. La corona pesava il giusto, ma il re sospettava che l'orafo avesse tenuto per sé una parte dell'oro, sostituendola con argento. Chiese ad Archimede di scoprirlo senza rovinare la corona.</p>
+    <p>Il racconto ci arriva da Vitruvio, un architetto romano vissuto circa due secoli dopo. Secondo lui Archimede ebbe l'idea entrando nella vasca da bagno, e uscì per strada gridando "Eureka!". Molti storici pensano che Archimede abbia usato piuttosto una bilancia immersa nell'acqua, con il principio che porta il suo nome.</p>
+
+    <p class="idea"><strong>L'idea in una frase.</strong> A parità di peso l'argento occupa quasi il doppio dello spazio dell'oro: più argento c'è nella corona, più acqua trabocca dal vaso.</p>
+
+    <h2>Prova tu</h2>
+    <div class="lab" id="lab">
+      <svg id="fig" viewBox="0 0 640 400" role="img" aria-label="Due vasi pieni d'acqua: in uno si immerge un blocco d'oro, nell'altro la corona"></svg>
+      <div class="controls">
+        <label>Argento nella corona <input type="range" id="ag" min="0" max="50" step="5" value="30"> <output id="ago"></output></label>
+        <button type="button" id="go" class="primary">Immergi</button>
+      </div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+
+    <details class="approfondimento">
+      <summary>Approfondimento</summary>
+      <p>Oro e argento hanno densità molto diverse: un centimetro cubo d'oro pesa 19,3 grammi, uno d'argento 10,5. Un chilo d'oro occupa quindi circa 52 cm³, un chilo d'argento circa 95 cm³.</p>
+      <p class="formula">V = m<sub>oro</sub> / 19,3 + m<sub>argento</sub> / 10,5</p>
+      <p>La differenza però è piccola: con una corona di un chilo e il 30% d'argento traboccano circa 13 cm³ d'acqua in più, poco meno di un cucchiaio. Per questo si pensa che Archimede abbia usato un metodo più sensibile: appendere corona e oro puro ai due bracci di una bilancia, in equilibrio nell'aria, e poi immergerli. In acqua la corona riceve una spinta maggiore, perché ha più volume, e la bilancia pende dalla parte dell'oro.</p>
+    </details>
+
+    <nav class="pager" aria-label="Moduli">
+      <a href="../archimede/galleggiamento.html">← Principio di Archimede</a>
+      <a href="../archimede/pi-greco.html">Misura del cerchio →</a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">Elementi in movimento · codice MIT, testi CC BY-SA 4.0 · <a href="../fonti.html">Fonti e crediti</a></div>
+  </footer>
+  <script type="module" src="../js/moduli/corona.js"></script>
+  <script type="module" src="../js/pwa.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quanti granelli di sabbia servono a riempire l'universo? · Elementi in movimento</title>
+  <meta name="description" content="Molti credevano che i granelli di sabbia fossero infiniti, o troppi per essere contati. Archimede inventa un modo per scrivere numeri enormi e mostra che bastano meno di 10⁶³ granelli per riempire l'intero universo.">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../img/icone/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../img/icone/apple-touch-icon.png">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <meta name="theme-color" content="#b5562b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Elementi">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Elementi <span>in movimento</span></a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#euclide">Euclide</a>
+        <a href="../index.html#archimede">Archimede</a>
+        <a href="../timeline.html">Linea del tempo</a>
+        <a href="../fonti.html">Fonti</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenuto" class="wrap">
+    <p class="kicker">Archimede · Arenario</p>
+    <h1>Quanti granelli di sabbia servono a riempire l'universo?</h1>
+    <p class="lead">Molti credevano che i granelli di sabbia fossero infiniti, o troppi per essere contati. Archimede inventa un modo per scrivere numeri enormi e mostra che bastano meno di 10⁶³ granelli per riempire l'intero universo.</p>
+    <p class="fonte">Fonte: Archimede, <em>Arenario</em> (dedicato al re Gelone)</p>
+
+    <h2>Il contesto</h2>
+    <p>I Greci scrivevano i numeri con le lettere dell'alfabeto, e il numero più grande che aveva un nome era la miriade, cioè 10 000. Con la "miriade di miriadi" si arrivava a 100 milioni, e lì il sistema finiva.</p>
+    <p>Nell'<em>Arenario</em> Archimede inventa un sistema per andare oltre: i numeri fino a una miriade di miriadi (10⁸) sono "del primo ordine"; 10⁸ diventa la nuova unità dei numeri "del secondo ordine", fino a 10¹⁶; e così via. Poi, per mostrare che il sistema funziona, stima quanti granelli di sabbia servirebbero per riempire l'universo, usando le misure degli astronomi del suo tempo.</p>
+
+    <p class="idea"><strong>L'idea in una frase.</strong> Partendo da un seme di papavero e ingrandendo un passo alla volta, ogni volta che il diametro cresce di 10 volte il numero di granelli cresce di 1000 volte.</p>
+
+    <h2>Prova tu</h2>
+    <div class="lab" id="lab">
+      <svg id="fig" viewBox="0 0 640 400" role="img" aria-label="Scala logaritmica del numero di granelli di sabbia, dal seme di papavero all'universo"></svg>
+      <div class="controls">
+        <label>Scrivi 10 alla <input type="range" id="exp" min="0" max="63" value="20"> <output id="expo"></output></label>
+      </div>
+      <div class="readout" id="nome" aria-live="polite"></div>
+    </div>
+
+    <details class="approfondimento">
+      <summary>Approfondimento</summary>
+      <p>La catena di Archimede, arrotondando sempre per eccesso:</p>
+      <ul>
+        <li>un seme di papavero contiene al massimo 10 000 granelli;</li>
+        <li>40 semi in fila fanno la larghezza di un dito: una sfera larga un dito contiene 40³ = 64 000 semi, meno di 10⁹ granelli;</li>
+        <li>uno stadio (circa 185 metri) è meno di 10 000 dita: la sfera cresce di 10¹² volte, meno di 10²¹ granelli;</li>
+        <li>il "cosmo" degli astronomi ha un diametro minore di 10¹⁰ stadi: meno di 10⁵¹ granelli;</li>
+        <li>la sfera delle stelle fisse di Aristarco è al massimo 10 000 volte più larga: meno di 10⁶³ granelli.</li>
+      </ul>
+      <p>Il punto chiave è che il volume cresce con il cubo del diametro: un diametro 10 000 volte più grande contiene 10 000³ = 10¹² volte più sabbia.</p>
+      <p>L'<em>Arenario</em> è anche una fonte preziosa di storia dell'astronomia: è il testo in cui Archimede ci racconta che Aristarco di Samo aveva proposto un universo con il Sole al centro e la Terra che gli gira intorno, diciotto secoli prima di Copernico.</p>
+    </details>
+
+    <nav class="pager" aria-label="Moduli">
+      <a href="../archimede/sfera-cilindro.html">← La sfera e il cilindro</a>
+      <a href="../archimede/vite.html">La vite di Archimede →</a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">Elementi in movimento · codice MIT, testi CC BY-SA 4.0 · <a href="../fonti.html">Fonti e crediti</a></div>
+  </footer>
+  <script type="module" src="../js/moduli/arenario.js"></script>
+  <script type="module" src="../js/pwa.js"></script>
+</body>
+</html>

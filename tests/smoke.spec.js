@@ -4,7 +4,9 @@ const { test, expect } = require('@playwright/test');
 const pages = [
   'index.html', 'timeline.html', 'fonti.html',
   'euclide/postulati.html', 'euclide/pitagora.html', 'euclide/mcd.html', 'euclide/primi.html',
-  'archimede/leva.html', 'archimede/galleggiamento.html', 'archimede/pi-greco.html', 'archimede/parabola.html',
+  'archimede/leva.html', 'archimede/galleggiamento.html', 'archimede/corona.html', 'archimede/pi-greco.html',
+  'archimede/parabola.html', 'archimede/spirale.html', 'archimede/sfera-cilindro.html', 'archimede/arenario.html',
+  'archimede/vite.html',
 ];
 
 for (const path of pages) {
@@ -41,4 +43,21 @@ test('pi greco: con 96 lati compaiono i limiti di Archimede', async ({ page }) =
 test('leva: 6 × 2 e 2 × 6 sono in equilibrio', async ({ page }) => {
   await page.goto('/archimede/leva.html');
   await expect(page.locator('#readout')).toContainText('In equilibrio');
+});
+
+test('corona: con il 30% di argento trabocca più acqua', async ({ page }) => {
+  await page.goto('/archimede/corona.html');
+  await page.getByRole('button', { name: 'Immergi' }).click();
+  await expect(page.locator('#readout')).toContainText('contiene argento', { timeout: 5000 });
+});
+
+test('Arenario: 10^20 è una miriade di unità del terzo ordine', async ({ page }) => {
+  await page.goto('/archimede/arenario.html');
+  await expect(page.locator('#nome')).toContainText('una miriade di unità del terzo ordine');
+});
+
+test('sfera e cilindro: le fette si sommano sempre a 1', async ({ page }) => {
+  await page.goto('/archimede/sfera-cilindro.html');
+  await page.locator('#h').fill('-70');
+  await expect(page.locator('#slices')).toContainText('0,51 + 0,49 = 1,00');
 });

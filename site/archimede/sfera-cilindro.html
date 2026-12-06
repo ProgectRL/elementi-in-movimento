@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La sfera e il cilindro · Elementi in movimento</title>
+  <meta name="description" content="Cono, sfera e cilindro della stessa altezza e larghezza hanno volumi nel rapporto 1 : 2 : 3. Archimede ne era così fiero da volerlo inciso sulla sua tomba.">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../img/icone/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../img/icone/apple-touch-icon.png">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <meta name="theme-color" content="#b5562b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Elementi">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Elementi <span>in movimento</span></a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#euclide">Euclide</a>
+        <a href="../index.html#archimede">Archimede</a>
+        <a href="../timeline.html">Linea del tempo</a>
+        <a href="../fonti.html">Fonti</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenuto" class="wrap">
+    <p class="kicker">Archimede · Sulla sfera e il cilindro</p>
+    <h1>La sfera e il cilindro</h1>
+    <p class="lead">Cono, sfera e cilindro della stessa altezza e larghezza hanno volumi nel rapporto 1 : 2 : 3. Archimede ne era così fiero da volerlo inciso sulla sua tomba.</p>
+    <p class="fonte">Fonte: Archimede, <em>Sulla sfera e il cilindro</em>, Libro I, Proposizioni 33-34 e Corollario; <em>Il metodo</em>, Proposizione 2</p>
+
+    <h2>Il contesto</h2>
+    <p>Prendi un cilindro e mettici dentro la sfera più grande che ci sta: tocca il fondo, il coperchio e le pareti. Archimede scoprì che la sfera occupa esattamente i due terzi del cilindro, e che anche la sua superficie è i due terzi di quella del cilindro, basi comprese.</p>
+    <p>Cicerone racconta che nel 75 a.C., durante il suo incarico in Sicilia, ritrovò la tomba di Archimede, coperta dai rovi, proprio grazie alla colonnina con la sfera e il cilindro scolpiti sopra.</p>
+
+    <p class="idea"><strong>L'idea in una frase.</strong> Taglia i tre solidi alla stessa altezza: la fetta di sfera più la fetta di cono è sempre uguale alla fetta di cilindro.</p>
+
+    <h2>Prova tu</h2>
+    <div class="lab" id="lab">
+      <svg id="fig" viewBox="0 0 640 420" role="img" aria-label="Cono, sfera e cilindro della stessa altezza, tagliati da un piano orizzontale"></svg>
+      <div class="controls">
+        <label>Altezza del taglio <input type="range" id="h" min="-100" max="100" value="40"> <output id="ho"></output></label>
+      </div>
+      <div class="readout" id="slices" aria-live="polite"></div>
+    </div>
+
+    <details class="approfondimento">
+      <summary>Approfondimento</summary>
+      <p>Con raggio r, i tre volumi sono:</p>
+      <p class="formula">cono = ⅓ π r² · 2r &nbsp; · &nbsp; sfera = ⁴⁄₃ π r³ &nbsp; · &nbsp; cilindro = π r² · 2r</p>
+      <p>cioè ⅔ π r³, ⁴⁄₃ π r³ e 2 π r³: proprio 1 : 2 : 3. Il cono ha la stessa base e la stessa altezza del cilindro. Nell'animazione lo stesso volume è disegnato come due coni con la punta al centro, uno per metà altezza: così le fette si confrontano più facilmente.</p>
+      <p>L'animazione mostra l'idea del <em>Metodo</em>: a distanza h dal centro, la fetta di sfera è un cerchio di area π(r² − h²), la fetta del doppio cono un cerchio di area π h², e la loro somma è π r², la fetta del cilindro. Se le fette si sommano così a ogni altezza, anche i volumi si sommano così: sfera + doppio cono = cilindro.</p>
+      <p>Archimede scoprì il risultato pensando a fette "pesate" su una leva, e poi lo dimostrò in modo rigoroso con il metodo di esaustione. Il <em>Metodo</em> fu ritrovato solo nel 1906, in un manoscritto riscritto da un monaco nel Medioevo.</p>
+    </details>
+
+    <nav class="pager" aria-label="Moduli">
+      <a href="../archimede/spirale.html">← La spirale di Archimede</a>
+      <a href="../archimede/arenario.html">L'Arenario →</a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">Elementi in movimento · codice MIT, testi CC BY-SA 4.0 · <a href="../fonti.html">Fonti e crediti</a></div>
+  </footer>
+  <script type="module" src="../js/moduli/sfera.js"></script>
+  <script type="module" src="../js/pwa.js"></script>
+</body>
+</html>

@@ -1,13 +1,18 @@
 // Service worker: salva il sito nella cache, così funziona anche senza connessione.
 // Quando cambi un file del sito, aumenta VERSIONE: i telefoni scaricheranno la nuova copia.
-const VERSIONE = 'v1';
+const VERSIONE = 'v2';
 const CACHE = 'elementi-' + VERSIONE;
 const FILE = [
   './',
+  'archimede/arenario.html',
+  'archimede/corona.html',
   'archimede/galleggiamento.html',
   'archimede/leva.html',
   'archimede/parabola.html',
   'archimede/pi-greco.html',
+  'archimede/sfera-cilindro.html',
+  'archimede/spirale.html',
+  'archimede/vite.html',
   'css/style.css',
   'euclide/mcd.html',
   'euclide/pitagora.html',
@@ -25,6 +30,8 @@ const FILE = [
   'index.html',
   'js/lib/geo.js',
   'js/lib/player.js',
+  'js/moduli/arenario.js',
+  'js/moduli/corona.js',
   'js/moduli/galleggiamento.js',
   'js/moduli/leva.js',
   'js/moduli/mcd.js',
@@ -33,6 +40,9 @@ const FILE = [
   'js/moduli/pitagora.js',
   'js/moduli/postulati.js',
   'js/moduli/primi.js',
+  'js/moduli/sfera.js',
+  'js/moduli/spirale.js',
+  'js/moduli/vite.js',
   'js/pwa.js',
   'manifest.webmanifest',
   'timeline.html',
