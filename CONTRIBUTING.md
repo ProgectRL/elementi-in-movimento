@@ -7,3 +7,11 @@
 5. Lavora su un ramo e apri una pull request: i test partono da soli.
 
 Regole per i testi: italiano semplice, frasi brevi, sempre opera e proposizione di riferimento, nessuna immagine coperta da diritti d'autore.
+
+## App installabile e uso offline
+
+Il sito è installabile sul telefono (manifest in `site/manifest.webmanifest`, icone in `site/img/icone/`) e funziona offline grazie a `site/sw.js`. Dopo aver aggiunto o cambiato file in `site/`, aggiorna l'elenco della cache e la versione:
+
+```bash
+python3 tools/aggiorna_cache.py --nuova-versione
+```

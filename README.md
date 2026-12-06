@@ -50,7 +50,8 @@ site/                 tutto ciò che viene pubblicato su GitHub Pages
   js/lib/geo.js       geometria, disegno SVG, punti trascinabili
   js/lib/player.js    controlli Avanti / Indietro / Riproduci
   js/moduli/          un file JavaScript per animazione
-tests/                test di fumo con Playwright
+tests/                test di fumo e di installabilità con Playwright
+tools/aggiorna_cache.py  aggiorna i file salvati per l'uso offline
 .github/workflows/    pubblicazione su Pages e test automatici
 ```
 
@@ -61,3 +62,10 @@ Ogni push sul ramo `main` pubblica la cartella `site/` su GitHub Pages tramite `
 ## Licenze
 
 Codice: [MIT](LICENSE). Testi: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.it).
+
+## Installarla sul telefono
+
+- **Android (Chrome)**: apri il sito, menu ⋮ → *Installa app* (o *Aggiungi a schermata Home*).
+- **iPhone/iPad (Safari)**: apri il sito, tasto Condividi → *Aggiungi alla schermata Home*.
+
+Una volta installata si apre a schermo intero e funziona anche senza connessione.

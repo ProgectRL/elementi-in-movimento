@@ -1,0 +1,20 @@
+{
+  "name": "Elementi in movimento",
+  "short_name": "Elementi",
+  "description": "Le scoperte di Euclide e Archimede spiegate con animazioni semplici.",
+  "lang": "it",
+  "id": "./",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fbf8f1",
+  "theme_color": "#b5562b",
+  "categories": ["education"],
+  "icons": [
+    { "src": "img/icone/icona-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "img/icone/icona-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "img/icone/icona-192-maskable.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "img/icone/icona-512-maskable.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
