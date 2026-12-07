@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La somma degli angoli di un triangolo · Elementi in movimento</title>
+  <meta name="description" content="In ogni triangolo i tre angoli insieme fanno due angoli retti, cioè 180°. Euclide lo dimostra con una sola retta parallela.">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../img/icone/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../img/icone/apple-touch-icon.png">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <meta name="theme-color" content="#b5562b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Elementi">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Elementi <span>in movimento</span></a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#euclide">Euclide</a>
+        <a href="../index.html#archimede">Archimede</a>
+        <a href="../timeline.html">Linea del tempo</a>
+        <a href="../fonti.html">Fonti</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenuto" class="wrap">
+    <p class="kicker">Euclide · Elementi, Libro I</p>
+    <h1>La somma degli angoli di un triangolo</h1>
+    <p class="lead">In ogni triangolo i tre angoli insieme fanno due angoli retti, cioè 180°. Euclide lo dimostra con una sola retta parallela.</p>
+    <p class="fonte">Fonte: Euclide, <em>Elementi</em>, Libro I, Proposizione 32</p>
+
+    <h2>Il contesto</h2>
+    <p>Che la somma degli angoli di un triangolo fosse costante lo sapevano già i matematici prima di Euclide; Proclo, un commentatore antico, attribuisce la scoperta ai Pitagorici. Negli <em>Elementi</em> questa è la Proposizione 32 del Libro I, e arriva subito dopo le proposizioni sulle rette parallele.</p>
+    <p>Non è un caso: per dimostrarla Euclide usa il quinto postulato, quello delle parallele. In una geometria dove quel postulato non vale, per esempio sulla superficie di una sfera, la somma degli angoli di un triangolo non è più 180°.</p>
+
+    <p class="idea"><strong>L'idea in una frase.</strong> Prolunga un lato e traccia la parallela al lato opposto: i tre angoli del triangolo si ritrovano tutti affiancati su una retta.</p>
+
+    <h2>Prova tu</h2>
+    <div class="lab" id="lab">
+      <svg id="fig" viewBox="0 0 640 400" role="img" aria-label="Triangolo ABC con un lato prolungato e una retta parallela"></svg>
+      <p class="fonte">Trascina i vertici A, B e C: la somma resta sempre 180°.</p>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+
+    <details class="approfondimento">
+      <summary>Approfondimento</summary>
+      <p>Gli angoli uguali si spiegano con due proposizioni precedenti: quando una retta taglia due parallele, gli angoli <em>alterni interni</em> sono uguali e gli angoli <em>corrispondenti</em> sono uguali (Elementi I.29). Il primo fatto dà l'angolo in A, il secondo l'angolo in B.</p>
+      <p class="formula">α + β + γ = 180°</p>
+      <p>La stessa proposizione dice anche che l'angolo esterno in C (tra il lato CA e il prolungamento di BC) è uguale alla somma dei due angoli interni opposti, α + β.</p>
+    </details>
+
+    <nav class="pager" aria-label="Moduli">
+      <a href="../euclide/postulati.html">← Postulati e costruzioni</a>
+      <a href="../euclide/pitagora.html">Teorema di Pitagora →</a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">Elementi in movimento · codice MIT, testi CC BY-SA 4.0 · <a href="../fonti.html">Fonti e crediti</a></div>
+  </footer>
+  <script type="module" src="../js/moduli/angoli.js"></script>
+  <script type="module" src="../js/pwa.js"></script>
+</body>
+</html>

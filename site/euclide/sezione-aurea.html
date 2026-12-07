@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>La sezione aurea · Elementi in movimento</title>
+  <meta name="description" content="Euclide insegna a dividere un segmento "in media ed estrema ragione": il tutto sta alla parte più grande come la parte più grande sta alla più piccola. Quel rapporto è il numero d'oro, circa 1,618.">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../img/icone/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../img/icone/apple-touch-icon.png">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <meta name="theme-color" content="#b5562b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Elementi">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Elementi <span>in movimento</span></a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#euclide">Euclide</a>
+        <a href="../index.html#archimede">Archimede</a>
+        <a href="../timeline.html">Linea del tempo</a>
+        <a href="../fonti.html">Fonti</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenuto" class="wrap">
+    <p class="kicker">Euclide · Elementi, Libri II e VI</p>
+    <h1>La sezione aurea</h1>
+    <p class="lead">Euclide insegna a dividere un segmento "in media ed estrema ragione": il tutto sta alla parte più grande come la parte più grande sta alla più piccola. Quel rapporto è il numero d'oro, circa 1,618.</p>
+    <p class="fonte">Fonte: Euclide, <em>Elementi</em>, Libro II, Proposizione 11; Libro VI, Definizione 3 e Proposizione 30</p>
+
+    <h2>Il contesto</h2>
+    <p>Euclide non usa mai le parole "sezione aurea" o "numero d'oro", che sono nate molti secoli dopo. Parla di una retta "divisa in media ed estrema ragione" e la costruisce due volte: nel Libro II con le aree e nel Libro VI con le proporzioni.</p>
+    <p>Questa divisione gli serve per costruire il pentagono regolare (Libro IV) e, nel Libro XIII, il dodecaedro e l'icosaedro. Il numero d'oro compare infatti dappertutto nel pentagono: il rapporto tra diagonale e lato è proprio 1,618…</p>
+
+    <p class="idea"><strong>L'idea in una frase.</strong> Si cerca il punto H del segmento AB tale che il quadrato su AH abbia la stessa area del rettangolo formato da AB e HB.</p>
+
+    <h2>Prova tu</h2>
+    <div class="lab" id="lab">
+      <svg id="fig" viewBox="0 0 640 420" role="img" aria-label="Costruzione della sezione aurea di un segmento AB"></svg>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+
+    <details class="approfondimento">
+      <summary>Approfondimento</summary>
+      <p>Se AB = 1 e AH = x, la condizione "quadrato su AH = rettangolo AB × HB" diventa x² = 1 · (1 − x). La soluzione positiva è</p>
+      <p class="formula">x = (√5 − 1) / 2 ≈ 0,618 &nbsp; e &nbsp; AB / AH = (1 + √5) / 2 ≈ 1,618</p>
+      <p>Nella costruzione il segmento EB è lungo √5/2 volte il lato del quadrato (teorema di Pitagora), e togliendo metà lato si ottiene proprio (√5 − 1)/2.</p>
+      <p>Il numero 1,618… si indica oggi con la lettera greca φ (phi). Molte affermazioni popolari sul suo uso nel Partenone o nei quadri del Rinascimento sono esagerate o non dimostrate; la sua presenza nella geometria del pentagono, invece, è certa.</p>
+    </details>
+
+    <nav class="pager" aria-label="Moduli">
+      <a href="../euclide/binomio.html">← Il quadrato del binomio</a>
+      <a href="../euclide/angolo-al-centro.html">Angolo al centro →</a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">Elementi in movimento · codice MIT, testi CC BY-SA 4.0 · <a href="../fonti.html">Fonti e crediti</a></div>
+  </footer>
+  <script type="module" src="../js/moduli/aurea.js"></script>
+  <script type="module" src="../js/pwa.js"></script>
+</body>
+</html>

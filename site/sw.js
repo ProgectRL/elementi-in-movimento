@@ -1,6 +1,6 @@
 // Service worker: salva il sito nella cache, così funziona anche senza connessione.
 // Quando cambi un file del sito, aumenta VERSIONE: i telefoni scaricheranno la nuova copia.
-const VERSIONE = 'v2';
+const VERSIONE = 'v3';
 const CACHE = 'elementi-' + VERSIONE;
 const FILE = [
   './',
@@ -14,10 +14,15 @@ const FILE = [
   'archimede/spirale.html',
   'archimede/vite.html',
   'css/style.css',
+  'euclide/angoli-triangolo.html',
+  'euclide/angolo-al-centro.html',
+  'euclide/binomio.html',
   'euclide/mcd.html',
   'euclide/pitagora.html',
   'euclide/postulati.html',
   'euclide/primi.html',
+  'euclide/sezione-aurea.html',
+  'euclide/solidi.html',
   'fonti.html',
   'img/favicon.svg',
   'img/icona.svg',
@@ -30,7 +35,11 @@ const FILE = [
   'index.html',
   'js/lib/geo.js',
   'js/lib/player.js',
+  'js/moduli/angoli.js',
   'js/moduli/arenario.js',
+  'js/moduli/aurea.js',
+  'js/moduli/binomio.js',
+  'js/moduli/centro.js',
   'js/moduli/corona.js',
   'js/moduli/galleggiamento.js',
   'js/moduli/leva.js',
@@ -41,6 +50,7 @@ const FILE = [
   'js/moduli/postulati.js',
   'js/moduli/primi.js',
   'js/moduli/sfera.js',
+  'js/moduli/solidi.js',
   'js/moduli/spirale.js',
   'js/moduli/vite.js',
   'js/pwa.js',

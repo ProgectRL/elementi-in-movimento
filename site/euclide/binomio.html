@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Il quadrato di una somma · Elementi in movimento</title>
+  <meta name="description" content="Euclide non scrive (a + b)² = a² + 2ab + b²: lo disegna. Un quadrato diviso in due quadrati e due rettangoli uguali.">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../img/icone/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../img/icone/apple-touch-icon.png">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <meta name="theme-color" content="#b5562b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Elementi">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Elementi <span>in movimento</span></a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#euclide">Euclide</a>
+        <a href="../index.html#archimede">Archimede</a>
+        <a href="../timeline.html">Linea del tempo</a>
+        <a href="../fonti.html">Fonti</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenuto" class="wrap">
+    <p class="kicker">Euclide · Elementi, Libro II</p>
+    <h1>Il quadrato di una somma</h1>
+    <p class="lead">Euclide non scrive (a + b)² = a² + 2ab + b²: lo disegna. Un quadrato diviso in due quadrati e due rettangoli uguali.</p>
+    <p class="fonte">Fonte: Euclide, <em>Elementi</em>, Libro II, Proposizione 4</p>
+
+    <h2>Il contesto</h2>
+    <p>Il Libro II degli <em>Elementi</em> è spesso chiamato "algebra geometrica": contiene molte delle regole che oggi scriviamo con le lettere, ma espresse con segmenti, quadrati e rettangoli. I Greci non avevano i simboli dell'algebra, che arriveranno quasi duemila anni dopo.</p>
+    <p>La Proposizione 4 dice: se un segmento è tagliato in due parti, il quadrato su tutto il segmento è uguale ai quadrati sulle due parti più due volte il rettangolo formato dalle due parti.</p>
+
+    <p class="idea"><strong>L'idea in una frase.</strong> Taglia il lato del quadrato in due parti a e b: dentro il quadrato compaiono un quadrato a², un quadrato b² e due rettangoli a × b.</p>
+
+    <h2>Prova tu</h2>
+    <div class="lab" id="lab">
+      <svg id="fig" viewBox="0 0 640 420" role="img" aria-label="Quadrato di lato a più b diviso in due quadrati e due rettangoli"></svg>
+      <div class="controls">
+        <label>a <input type="range" id="a" min="1" max="9" value="5"> <output id="ao"></output></label>
+        <label>b <input type="range" id="b" min="1" max="9" value="3"> <output id="bo"></output></label>
+      </div>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+
+    <details class="approfondimento">
+      <summary>Approfondimento</summary>
+      <p>In simboli moderni la proposizione è la formula del quadrato di un binomio:</p>
+      <p class="formula">(a + b)² = a² + 2ab + b²</p>
+      <p>Nel Libro II ci sono anche le versioni "geometriche" di altre formule: per esempio la Proposizione 5 corrisponde a (a + b)(a − b) = a² − b². Queste figure servivano ai Greci per risolvere quelle che oggi chiamiamo equazioni di secondo grado.</p>
+    </details>
+
+    <nav class="pager" aria-label="Moduli">
+      <a href="../euclide/pitagora.html">← Teorema di Pitagora</a>
+      <a href="../euclide/sezione-aurea.html">La sezione aurea →</a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">Elementi in movimento · codice MIT, testi CC BY-SA 4.0 · <a href="../fonti.html">Fonti e crediti</a></div>
+  </footer>
+  <script type="module" src="../js/moduli/binomio.js"></script>
+  <script type="module" src="../js/pwa.js"></script>
+</body>
+</html>

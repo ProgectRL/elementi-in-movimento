@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Angolo al centro e angolo alla circonferenza · Elementi in movimento</title>
+  <meta name="description" content="Un angolo con il vertice sulla circonferenza è sempre la metà dell'angolo al centro che guarda lo stesso arco. E se l'arco è mezza circonferenza, l'angolo è retto.">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../img/icone/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../img/icone/apple-touch-icon.png">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <meta name="theme-color" content="#b5562b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Elementi">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Elementi <span>in movimento</span></a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#euclide">Euclide</a>
+        <a href="../index.html#archimede">Archimede</a>
+        <a href="../timeline.html">Linea del tempo</a>
+        <a href="../fonti.html">Fonti</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenuto" class="wrap">
+    <p class="kicker">Euclide · Elementi, Libro III</p>
+    <h1>Angolo al centro e angolo alla circonferenza</h1>
+    <p class="lead">Un angolo con il vertice sulla circonferenza è sempre la metà dell'angolo al centro che guarda lo stesso arco. E se l'arco è mezza circonferenza, l'angolo è retto.</p>
+    <p class="fonte">Fonte: Euclide, <em>Elementi</em>, Libro III, Proposizioni 20, 21 e 31</p>
+
+    <h2>Il contesto</h2>
+    <p>Il Libro III degli <em>Elementi</em> è dedicato al cerchio: corde, tangenti, archi e angoli. Una delle sue proposizioni più usate è la 20: l'angolo al centro è il doppio dell'angolo alla circonferenza che insiste sullo stesso arco.</p>
+    <p>Da qui seguono subito due conseguenze. Tutti gli angoli alla circonferenza che guardano lo stesso arco sono uguali (Proposizione 21). E l'angolo inscritto in una semicirconferenza è retto (Proposizione 31): un risultato che la tradizione attribuisce a Talete, vissuto tre secoli prima di Euclide.</p>
+
+    <p class="idea"><strong>L'idea in una frase.</strong> Muovi il punto P sulla circonferenza: l'angolo in P cambia posizione ma non ampiezza, ed è sempre la metà dell'angolo in O.</p>
+
+    <h2>Prova tu</h2>
+    <div class="lab" id="lab">
+      <svg id="fig" viewBox="0 0 640 420" role="img" aria-label="Circonferenza con un angolo al centro e un angolo alla circonferenza sullo stesso arco"></svg>
+      <div class="controls">
+        <button type="button" id="diam">Metti A e B agli estremi di un diametro</button>
+      </div>
+      <p class="fonte">Trascina A, B e P lungo la circonferenza.</p>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+
+    <details class="approfondimento">
+      <summary>Approfondimento</summary>
+      <p>La dimostrazione di Euclide traccia il diametro che passa per P. Ogni triangolo come OPA è isoscele (OP e OA sono raggi), quindi ha due angoli uguali; l'angolo esterno in O è la somma di quei due angoli, cioè il doppio di uno di essi. Sommando le due parti si ottiene il risultato.</p>
+      <p class="formula">angolo AOB = 2 × angolo APB</p>
+      <p>Se A e B sono gli estremi di un diametro, l'angolo al centro è un angolo piatto (180°), quindi l'angolo in P è 90°. È il modo più semplice per disegnare un angolo retto con riga e compasso.</p>
+    </details>
+
+    <nav class="pager" aria-label="Moduli">
+      <a href="../euclide/sezione-aurea.html">← La sezione aurea</a>
+      <a href="../euclide/mcd.html">Algoritmo di Euclide →</a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">Elementi in movimento · codice MIT, testi CC BY-SA 4.0 · <a href="../fonti.html">Fonti e crediti</a></div>
+  </footer>
+  <script type="module" src="../js/moduli/centro.js"></script>
+  <script type="module" src="../js/pwa.js"></script>
+</body>
+</html>

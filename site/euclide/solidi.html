@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>I cinque solidi regolari · Elementi in movimento</title>
+  <meta name="description" content="Esistono solo cinque solidi con tutte le facce uguali e regolari e tutti i vertici uguali. Euclide chiude gli Elementi costruendoli e dimostrando che non ce ne sono altri.">
+  <link rel="icon" href="../img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../img/icone/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="apple-touch-icon" href="../img/icone/apple-touch-icon.png">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <meta name="theme-color" content="#b5562b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Elementi">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <a class="skip" href="#contenuto">Vai al contenuto</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">Elementi <span>in movimento</span></a>
+      <nav class="site-nav" aria-label="Navigazione principale">
+        <a href="../index.html">Home</a>
+        <a href="../index.html#euclide">Euclide</a>
+        <a href="../index.html#archimede">Archimede</a>
+        <a href="../timeline.html">Linea del tempo</a>
+        <a href="../fonti.html">Fonti</a>
+      </nav>
+    </div>
+  </header>
+  <main id="contenuto" class="wrap">
+    <p class="kicker">Euclide · Elementi, Libro XIII</p>
+    <h1>I cinque solidi regolari</h1>
+    <p class="lead">Esistono solo cinque solidi con tutte le facce uguali e regolari e tutti i vertici uguali. Euclide chiude gli Elementi costruendoli e dimostrando che non ce ne sono altri.</p>
+    <p class="fonte">Fonte: Euclide, <em>Elementi</em>, Libro XIII, Proposizioni 13-18</p>
+
+    <h2>Il contesto</h2>
+    <p>L'ultimo libro degli <em>Elementi</em> è dedicato ai solidi regolari: tetraedro, cubo, ottaedro, dodecaedro e icosaedro. Euclide li inscrive in una sfera, uno per proposizione, e confronta i loro spigoli.</p>
+    <p>Sono chiamati anche "solidi platonici" perché Platone, nel dialogo <em>Timeo</em>, li associa agli elementi della natura: il fuoco al tetraedro, la terra al cubo, l'aria all'ottaedro, l'acqua all'icosaedro e l'intero universo al dodecaedro. Per alcuni storici tutta l'opera di Euclide è costruita per arrivare a questo libro finale.</p>
+
+    <p class="idea"><strong>L'idea in una frase.</strong> Attorno a un vertice gli angoli delle facce devono sommare meno di 360°: con triangoli, quadrati e pentagoni ci sono solo cinque possibilità.</p>
+
+    <h2>Prova tu</h2>
+    <div class="lab" id="lab">
+      <div class="chip-row" id="scelta" role="group" aria-label="Scegli il solido"></div>
+      <svg id="fig" viewBox="0 0 640 400" role="img" aria-label="Solido regolare in rotazione"></svg>
+      <p class="fonte">Trascina il solido per ruotarlo.</p>
+      <div class="readout" id="readout" aria-live="polite"></div>
+    </div>
+
+    <details class="approfondimento">
+      <summary>Approfondimento</summary>
+      <p>Perché solo cinque? In un vertice di un solido si incontrano almeno tre facce, e la somma dei loro angoli deve essere minore di 360°, altrimenti la figura si appiattisce:</p>
+      <ul>
+        <li>triangoli (60°): 3, 4 o 5 per vertice → tetraedro, ottaedro, icosaedro (6 triangoli fanno già 360°);</li>
+        <li>quadrati (90°): solo 3 per vertice → cubo;</li>
+        <li>pentagoni (108°): solo 3 per vertice → dodecaedro;</li>
+        <li>esagoni (120°): 3 fanno già 360°, quindi nessun solido.</li>
+      </ul>
+      <p>È esattamente il ragionamento che Euclide fa alla fine della Proposizione 18. La relazione V − S + F = 2 tra vertici, spigoli e facce, mostrata nell'animazione, non è di Euclide: la scoprirà Eulero nel 1750.</p>
+    </details>
+
+    <nav class="pager" aria-label="Moduli">
+      <a href="../euclide/primi.html">← Infinità dei numeri primi</a>
+      <a href="../archimede/leva.html">Legge della leva →</a>
+    </nav>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">Elementi in movimento · codice MIT, testi CC BY-SA 4.0 · <a href="../fonti.html">Fonti e crediti</a></div>
+  </footer>
+  <script type="module" src="../js/moduli/solidi.js"></script>
+  <script type="module" src="../js/pwa.js"></script>
+</body>
+</html>

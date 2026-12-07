@@ -9,9 +9,14 @@ Sito pubblicato: https://progectrl.github.io/elementi-in-movimento/
 | Percorso | Modulo | Fonte |
 | --- | --- | --- |
 | Euclide | I postulati e il triangolo equilatero | *Elementi* I.1 |
+| Euclide | La somma degli angoli di un triangolo | *Elementi* I.32 |
 | Euclide | Il teorema di Pitagora | *Elementi* I.47 |
+| Euclide | Il quadrato di una somma | *Elementi* II.4 |
+| Euclide | La sezione aurea | *Elementi* II.11, VI.30 |
+| Euclide | Angolo al centro e alla circonferenza | *Elementi* III.20, III.31 |
 | Euclide | L'algoritmo di Euclide (MCD) | *Elementi* VII.2 |
 | Euclide | I numeri primi sono infiniti | *Elementi* IX.20 |
+| Euclide | I cinque solidi regolari | *Elementi* XIII.13-18 |
 | Archimede | La legge della leva | *Sull'equilibrio dei piani* I.6-7 |
 | Archimede | Il principio di Archimede | *Sui galleggianti* I.5-7 |
 | Archimede | La corona di Gerone | Vitruvio, *De architectura* IX |
@@ -21,8 +26,6 @@ Sito pubblicato: https://progectrl.github.io/elementi-in-movimento/
 | Archimede | La sfera e il cilindro | *Sulla sfera e il cilindro* I.33-34, *Il metodo* |
 | Archimede | L'Arenario | *Arenario* |
 | Archimede | La vite di Archimede | Diodoro Siculo, Vitruvio X |
-
-In arrivo: sezione aurea e solidi regolari.
 
 ## Come provarlo sul tuo computer
 
